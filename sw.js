@@ -1,4 +1,4 @@
-const CACHE_NAME = 'khanevadeh-amoozesh-v2';
+const CACHE_NAME = 'khanevadeh-amoozesh-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
