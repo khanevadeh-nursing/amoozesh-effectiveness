@@ -1,0 +1,27 @@
+{
+  "name": "سامانه جامع ارزیابی اثربخشی آموزشی پرستاری — بیمارستان خانواده نزاجا",
+  "short_name": "اثربخشی آموزشی",
+  "description": "سامانه جامع ارزیابی اثربخشی دوره‌های آموزشی پرستاری بیمارستان تخصصی و فوق تخصصی خانواده نزاجا",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "fa",
+  "orientation": "any",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1B365D",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
